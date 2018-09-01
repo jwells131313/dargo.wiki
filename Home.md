@@ -1,6 +1,6 @@
 Dependency Injection for GO!
 
-Welcome to Dargo, a dependency injection mechanism for Go.  Firstly, about the name: Dargo stands for
+Welcome to Dargo, a dependency injection library for Go.  Firstly, about the name: Dargo stands for
 "Dynamic Application Registry for GO."  While, that name does fit, since there **is**, in fact,
 a dynamic in-memory service registry at the heart of Dargo, in truth, it's the name of my dog.  And I made
 the acronym sort-of kind-of fit.  So sue me.  No, not really.  I can't afford lawyers.
