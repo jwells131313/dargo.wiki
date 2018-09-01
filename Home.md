@@ -20,9 +20,21 @@ The main idea behind the dependency injection is to use the tag elements of stru
 to inject.  For example, if you have a Service A which depends on Service B and C, and B also depends on D,
 you might define your structures for those services like this:
 
-`
     type ServiceA struct {
-      B ServiceB ``inject:"ServiceBName"``
-      C ServiceC ``inject:"ServiceCName"``
+      B *ServiceB `inject:"BName"`
+      C *ServiceC `inject:"CName"`
     }
-`
+
+    type ServiceB struct {
+      // whatever is here
+    }
+
+    type ServiceC struct {
+      D *ServiceD `inject:"DName"`
+    }
+
+Dargo services are normally lazy (although there is an Immediate scope whose services are NOT, in fact, lazy).
+They will not get created until someone looks them up or tries to inject them.  The central service registry
+of "Application Registry" fame is not in fact a registry of services themselves, but of service descriptions.
+
+Normally, when you create this registry at the start of your program you bind service descriptions
