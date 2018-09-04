@@ -7,12 +7,12 @@ the acronym sort-of kind-of fit.  So sue me.  No, not really.  I can't afford la
 
 I am also the technical lead for the java hk2 project, which is a dependency injection system for Java used as
 the basis for several projects, like Jersey, GlassFish, WebLogic and more.  Any similarities between the
-hk2 and Dargo API is purely intended.  However, Go is a different language with different strengths
+hk2 and Dargo API are purely intended.  However, Go is a different language with different strengths
 and weaknesses and I hope that the Dargo API is a more go-friendly language.
 
 The biggest difference between hk2 and Dargo is that in hk2 services are normally categorized by their
-Java type.  The original versions of Dargo also had this, but it doesn't really work very well in Go,
-because in Go no-one really uses the reflect.Type of their services in day-to-day programming.  So
+Java type.  The original versions of Dargo also had this, but it doesn' work very well in Go,
+because in Go no-one uses the reflect.Type of their services in day-to-day programming.  So
 instead Dargo services are more simply categorized by names.  These names are more complex, as they
 have a namespace component, but they are also a lot more natural to use in Go.
 
